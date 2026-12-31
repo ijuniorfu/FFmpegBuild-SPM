@@ -62,14 +62,14 @@ let package = Package(
             ]
         ),
         // Prebuilt xcframeworks (created by build.sh)
-        .binaryTarget(name: "AetherLibavcodec", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibavcodec.xcframework.zip", checksum: "c71cc354cb01e311f4a435bf8cbf8f2be570451236250725c9815fa4d609edf5"),
-        .binaryTarget(name: "AetherLibavformat", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibavformat.xcframework.zip", checksum: "a19a54e6af740dca3d5b8cdaaa91aea15539f5af9319738656b765941dd0413e"),
-        .binaryTarget(name: "AetherLibavutil", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibavutil.xcframework.zip", checksum: "734958023cb6454dc10bf0b65f7be04e68bfa0035789e6de405b3dd3ffc63427"),
-        .binaryTarget(name: "AetherLibswresample", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibswresample.xcframework.zip", checksum: "52633cb1925d0e8d16bf7be8a3070e881e0254e08a7b5e79e0a9945ecbb1e463"),
-        .binaryTarget(name: "AetherLibswscale", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibswscale.xcframework.zip", checksum: "cc1cd063988aa9ece0876163490fa0cdb051dd719780edf61ad854dc313ac812"),
-        .binaryTarget(name: "AetherLibdav1d", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibdav1d.xcframework.zip", checksum: "1e0b685a130f3fc5bbdfcd8b78f0750423a77e869686a93ddc2ffb70c47622da"),
-        .binaryTarget(name: "AetherLibavfilter", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibavfilter.xcframework.zip", checksum: "d93868633be18fd596705c7cfae26189a52a2fec587ff8609298a75d68ad1131"),
-        .binaryTarget(name: "AetherLibzimg", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibzimg.xcframework.zip", checksum: "6d198658c3c380e3e5f56e0ed98250acf0975020d35f5cddf5c865691e4fa807"),
-        .binaryTarget(name: "AetherLibzvbi", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.4.0/AetherLibzvbi.xcframework.zip", checksum: "b17bfbfac521cd1af30cc03ea0397ad3e4fb0c96a6509bee8293501a52d91f6d"),
+        .binaryTarget(name: "AetherLibavcodec", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibavcodec.xcframework.zip", checksum: "cda2acb50b38161e889a009532187e95195f973383b21e8895b7c85df8b388d5"),
+        .binaryTarget(name: "AetherLibavformat", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibavformat.xcframework.zip", checksum: "643235ebe5267ce7c00ff12f42f716287c3ff5bcfbf2b5b8b8546d46cfca6f0c"),
+        .binaryTarget(name: "AetherLibavutil", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibavutil.xcframework.zip", checksum: "95efaf91d17e806c3a7747b3ae5e39618db3740d9eb4f2be732ac514c4e718a0"),
+        .binaryTarget(name: "AetherLibswresample", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibswresample.xcframework.zip", checksum: "09fd50b861c6865524075507347f9b675373a4cb3a08512fe961bd243e605476"),
+        .binaryTarget(name: "AetherLibswscale", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibswscale.xcframework.zip", checksum: "7add6d884728cd8dfe7283c834ccc0dbd8684732c015f6eb9a9407a0290e331a"),
+        .binaryTarget(name: "AetherLibdav1d", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibdav1d.xcframework.zip", checksum: "6eb2d99e26b66893d2e5fbd67ba60ff9cec81c9594cd413aa6cbaa7dac5f7e6b"),
+        .binaryTarget(name: "AetherLibavfilter", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibavfilter.xcframework.zip", checksum: "3853cefab624fee3766d036a7dc33e32c8f11b1b6895ff323b7f301c5b56e4c4"),
+        .binaryTarget(name: "AetherLibzimg", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibzimg.xcframework.zip", checksum: "3bea651549586bf7d2a66384d137d063d287ec2550fe6ee135a94871afcbb0e6"),
+        .binaryTarget(name: "AetherLibzvbi", url: "https://github.com/superuser404notfound/FFmpegBuild/releases/download/4.5.0/AetherLibzvbi.xcframework.zip", checksum: "49c8be306f240fcf2dcc599a6fbd9e307e8108737533f30f4125066b8b92a95f"),
     ]
 )
